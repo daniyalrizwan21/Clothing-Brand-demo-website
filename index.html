@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Zarin | Luxury Tailoring</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ 
+  <nav>
+    <h1 class="logo">ZARIN</h1>
+    <div>
+      <a href="#collection">Collection</a>
+      <a href="#about">Atelier</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <button id="bag">Bag (0)</button>
+    </div>
+  </nav>
+
+  <div id="bagbox">
+    <h3>Your Bag</h3>
+    <div id="bagitems"></div>
+    <p id="total"></p>
+    <button id="order">Place order</button>
+  </div>
+
+  <header class="hero">
+    <p class="small">WINTER 2026</p>
+    <h2>Dressed in quiet authority.</h2>
+    <p class="sub">Hand-tailored coats, evening wear and silk. Made to your measurements in our Karachi atelier.</p>
+    <a class="btn" href="#collection">Shop Collection</a>
+    <a class="btn plain" href="#contact">Book a Fitting</a>
+  </header>
+
+  <div class="strip">
+    <p>Free alterations for life</p>
+    <p>Worldwide delivery</p>
+    <p>Made by hand</p>
+  </div>
+
+  <section id="collection">
+    <h2>The Winter Collection</h2>
+    <p class="intro">Limited runs of fifty pieces. Once they are gone, they are gone.</p>
+
+    <!-- Filter buttons: data-type batata hai kaun si category -->
+    <div class="filters">
+      <button class="filter active" data-type="all">All</button>
+      <button class="filter" data-type="coats">Coats</button>
+      <button class="filter" data-type="dresses">Dresses</button>
+      <button class="filter" data-type="shirts">Shirts</button>
+      <button class="filter" data-type="accessories">Accessories</button>
+    </div>
+
+    <div class="products">
+
+      <div class="card" data-name="Camel Overcoat" data-price="2400" data-type="coats">
+        <div class="pic">🧥</div>
+        <h3>Camel Overcoat</h3>
+        <p class="note">Cashmere blend</p>
+        <p class="price">$2,400</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Noor Evening Gown" data-price="3100" data-type="dresses">
+        <div class="pic">👗</div>
+        <h3>Noor Evening Gown</h3>
+        <p class="note">Silk crepe</p>
+        <p class="price">$3,100</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Sea Island Shirt" data-price="420" data-type="shirts">
+        <div class="pic">👔</div>
+        <h3>Sea Island Shirt</h3>
+        <p class="note">Egyptian cotton</p>
+        <p class="price">$420</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Mulberry Silk Scarf" data-price="310" data-type="accessories">
+        <div class="pic">🧣</div>
+        <h3>Mulberry Silk Scarf</h3>
+        <p class="note">Hand-rolled edge</p>
+        <p class="price">$310</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Charcoal Wool Coat" data-price="1900" data-type="coats">
+        <div class="pic">🧥</div>
+        <h3>Charcoal Wool Coat</h3>
+        <p class="note">Italian wool</p>
+        <p class="price">$1,900</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Midnight Cocktail Dress" data-price="1750" data-type="dresses">
+        <div class="pic">👗</div>
+        <h3>Midnight Cocktail Dress</h3>
+        <p class="note">Velvet</p>
+        <p class="price">$1,750</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Ivory Dress Shirt" data-price="380" data-type="shirts">
+        <div class="pic">👔</div>
+        <h3>Ivory Dress Shirt</h3>
+        <p class="note">Poplin cotton</p>
+        <p class="price">$380</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+      <div class="card" data-name="Leather Gloves" data-price="260" data-type="accessories">
+        <div class="pic">🧤</div>
+        <h3>Leather Gloves</h3>
+        <p class="note">Lambskin, silk lined</p>
+        <p class="price">$260</p>
+        <button class="add">Add to bag</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about" class="dark">
+    <h2>Made slowly, on purpose.</h2>
+    <p class="intro">Every Zarin garment starts with a paper pattern drawn for one person. A coat takes our tailors sixty hours: canvas chest, hand-padded lapels, buttonholes stitched one at a time.</p>
+
+    <div class="stats">
+      <div>
+        <h3>60</h3>
+        <p>hours per coat</p>
+      </div>
+      <div>
+        <h3>1998</h3>
+        <p>year founded</p>
+      </div>
+      <div>
+        <h3>50</h3>
+        <p>pieces per design</p>
+      </div>
+      <div>
+        <h3>12</h3>
+        <p>master tailors</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Zarin Promise</h2>
+    <div class="three">
+      <div class="box">
+        <h3>Made to measure</h3>
+        <p>Book a private fitting and we draw a pattern that fits only you.</p>
+      </div>
+      <div class="box">
+        <h3>Alterations for life</h3>
+        <p>Weight changes, trends change. We adjust your garment free, forever.</p>
+      </div>
+      <div class="box">
+        <h3>Delivered worldwide</h3>
+        <p>Insured delivery to your door in 5 to 10 days, wrapped in our signature box.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="dark">
+    <h2>What our clients say</h2>
+    <div class="three">
+      <div class="box">
+        <p class="quote">The best coat I have ever owned. It fits like it grew on me.</p>
+        <p class="note">Ahmed R., Lahore</p>
+      </div>
+      <div class="box">
+        <p class="quote">My wedding gown was perfect. Every stitch, every detail.</p>
+        <p class="note">Sana K., Dubai</p>
+      </div>
+      <div class="box">
+        <p class="quote">Five years on, the shirts still look new. Worth every rupee.</p>
+        <p class="note">Faisal M., Karachi</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Book a private fitting</h2>
+    <p class="intro">Leave your email and a tailor will arrange a time with you.</p>
+    <form id="form">
+      <input type="email" placeholder="Your email" required>
+      <button type="submit">Request</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <div class="cols">
+      <div>
+        <h3>ZARIN</h3>
+        <p>Luxury tailoring since 1998.</p>
+      </div>
+      <div>
+        <h3>Visit us</h3>
+        <p>Clifton, Karachi</p>
+        <p>Mon to Sat, 11am to 8pm</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@maisonzarin.com</p>
+        <p>+92 300 0000000</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 Maison Zarin. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
